@@ -116,40 +116,7 @@ export default function PantallaIngreso() {
           </div>
         </div>
 
-        <div className="mt-4 bg-warn-50 border border-warn-400/40 rounded-xl p-4 space-y-2">
-          <div className="flex items-center gap-2">
-            <div className="w-6 h-6 rounded-full bg-warn-400 flex items-center justify-center">
-              <Info size={12} className="text-white" />
-            </div>
-            <p className="text-xs font-extrabold text-warn-text">USUARIOS DEMO</p>
-          </div>
-          <button
-            type="button"
-            onClick={() => llenarDemo('fernando.omonte', '123456')}
-            className="w-full flex items-center justify-between bg-white rounded-lg px-3 py-2 hover:bg-warn-50 border border-warn-400/30"
-          >
-            <div className="text-left">
-              <p className="text-xs font-bold text-slate-900">Administrador · Fiscal</p>
-              <p className="text-[10px] text-slate-500 font-mono">fernando.omonte / 123456</p>
-            </div>
-            <span className="text-[10px] font-bold text-brand-600">Usar →</span>
-          </button>
-          <button
-            type="button"
-            onClick={() => llenarDemo('bruno.meneses', '123456')}
-            className="w-full flex items-center justify-between bg-white rounded-lg px-3 py-2 hover:bg-warn-50 border border-warn-400/30"
-          >
-            <div className="text-left">
-              <p className="text-xs font-bold text-slate-900">Jugador</p>
-              <p className="text-[10px] text-slate-500 font-mono">bruno.meneses / 123456</p>
-            </div>
-            <span className="text-[10px] font-bold text-brand-600">Usar →</span>
-          </button>
-        </div>
-
-        <p className="text-[10px] text-slate-400 text-center mt-auto pt-6">
-          v1.0 · Club Unión Cochabamba © 2026
-        </p>
+        
       </form>
     </MarcoTelefono>
   )
